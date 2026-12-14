@@ -1,18 +1,22 @@
 import type { Metadata } from "next";
-import { Archivo, Inter } from "next/font/google";
+import localFont from "next/font/local";
 import { SITE_CONFIG } from "@/lib/site-data";
 import "./globals.css";
 
-const archivo = Archivo({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
+const archivo = localFont({
+  src: [
+    { path: "../fonts/archivo-latin.woff2", weight: "400 700", style: "normal" },
+    { path: "../fonts/archivo-latin-ext.woff2", weight: "400 700", style: "normal" },
+  ],
   variable: "--font-archivo",
   display: "swap",
 });
 
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+const inter = localFont({
+  src: [
+    { path: "../fonts/inter-latin.woff2", weight: "400 700", style: "normal" },
+    { path: "../fonts/inter-latin-ext.woff2", weight: "400 700", style: "normal" },
+  ],
   variable: "--font-inter",
   display: "swap",
 });
