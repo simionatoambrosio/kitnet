@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import { Analytics } from "@vercel/analytics/next";
 import { SITE_CONFIG } from "@/lib/site-data";
 import "./globals.css";
 
@@ -24,17 +25,17 @@ const inter = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title:
-    "Kitnet Adamantina — Aluguel Mensal perto da FAI e Apartamentos no Airbnb",
+    "Kitnet Adamantina — Hospedagem no Airbnb e Aluguel Mensal perto da FAI",
   description:
-    "Aluguel de kitnets de 26m² em Adamantina a 250m do Campus II da FAI (com ou sem fiador) e apartamentos mobiliados por temporada no Airbnb. Portão eletrônico, Wi-Fi e câmeras de segurança.",
+    "Apartamentos privativos de ~25 m² a 250 m do Campus II da FAI em Adamantina/SP, com cozinha completa, check-in autônomo e nota 4,98 no Airbnb. Também oferecemos kitnets para aluguel mensal com ou sem fiador.",
   keywords: [
+    "hospedagem adamantina sp",
+    "airbnb adamantina",
+    "apartamento por temporada adamantina",
     "kitnet adamantina",
     "aluguel kitnet adamantina",
     "kitnet perto da FAI adamantina",
     "aluguel mensal adamantina",
-    "airbnb adamantina",
-    "apartamento por temporada adamantina",
-    "hospedagem adamantina sp",
   ],
   alternates: {
     canonical: "/",
@@ -45,23 +46,24 @@ export const metadata: Metadata = {
     url: SITE_CONFIG.url,
     siteName: SITE_CONFIG.name,
     title:
-      "Kitnet Adamantina — Aluguel Mensal perto da FAI e Diárias no Airbnb",
+      "Kitnet Adamantina — Hospedagem no Airbnb e Aluguel Mensal perto da FAI",
     description:
-      "Kitnets planejadas de 26m² a 250m do Campus II da FAI para locação mensal (com ou sem fiador) e 4 apartamentos completos no Airbnb (Superhost ★ 4,98).",
+      "Apartamentos privativos de ~25 m² a 250 m da FAI em Adamantina/SP com cozinha completa, check-in autônomo e Superhost ★ 4,98 no Airbnb. Kitnets mensais a partir de R$ 1.200/mês.",
     images: [
       {
         url: "/images/hero.webp",
         width: 1600,
         height: 1200,
-        alt: "Kitnet Adamantina — Aluguel Mensal e Temporada em Adamantina/SP",
+        alt: "Kitnet Adamantina — Hospedagem no Airbnb e Aluguel Mensal em Adamantina/SP",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kitnet Adamantina — Aluguel Mensal e Apartamentos no Airbnb",
+    title:
+      "Kitnet Adamantina — Hospedagem no Airbnb e Aluguel Mensal perto da FAI",
     description:
-      "Espaço planejado de 26m² a 250m do Campus II da FAI em Adamantina/SP. Aluguel mensal com ou sem fiador e diárias no Airbnb.",
+      "Apartamentos privativos de ~25 m² a 250 m do Campus II da FAI em Adamantina/SP. Reserve pelo Airbnb (Superhost ★ 4,98) ou conheça o aluguel mensal.",
     images: ["/images/hero.webp"],
   },
   icons: {
@@ -81,7 +83,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR" className={`${archivo.variable} ${inter.variable}`}>
-      <body className="font-sans antialiased">{children}</body>
+      <body className="font-sans antialiased">
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }

@@ -10,9 +10,9 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          DEFAULT: "#0D5934",
-          hover: "#0A4327",
-          deep: "#062315",
+          DEFAULT: "#156242",
+          hover: "#0F4C33",
+          deep: "#0B3523",
           subtle: "#DBF0E6",
           accent: "#156242",
         },
@@ -23,9 +23,9 @@ const config: Config = {
         },
         surface: {
           DEFAULT: "#FFFFFF",
-          subtle: "#F9F9F9",
-          border: "#E0E0E0",
-          divider: "#EDEDED",
+          subtle: "#F8FAF9",
+          border: "#E2E6E4",
+          divider: "#ECEFED",
         },
         airbnb: {
           DEFAULT: "#F05B61",

@@ -3,7 +3,8 @@ export const SITE_CONFIG = {
   url: "https://kitnet.vercel.app",
   phoneDisplay: "(18) 99797-8744",
   phoneRaw: "5518997978744",
-  address: "Rua Euclides Belo de Oliveira, 222 — Residencial Rio Branco, Adamantina/SP",
+  address:
+    "Rua Euclides Belo de Oliveira, 222 — Residencial Rio Branco, Adamantina/SP",
   addressShort: "Rua Euclides Belo de Oliveira nº 222, Adamantina/SP",
   cep: "17808-066",
   instagramUrl: "https://www.instagram.com/kitnet.adt/",
@@ -21,7 +22,7 @@ export const SITE_CONFIG = {
     googleScore: "5,0",
     googleCount: 11,
     airbnbScore: "4,98",
-    airbnbCount: 110,
+    airbnbCount: 113,
   },
 } as const;
 
@@ -33,225 +34,256 @@ export function buildWhatsAppUrl(message: string): string {
 
 export const WHATSAPP_LINKS = {
   geral: buildWhatsAppUrl(
-    "Olá, tudo bem? Gostaria de saber mais sobre as kitnets e apartamentos da Kitnet Adamantina!"
+    "Olá! Gostaria de saber mais sobre os apartamentos e kitnets da Kitnet Adamantina."
+  ),
+  airbnbDuvida: buildWhatsAppUrl(
+    "Olá! Estou escolhendo um apartamento para reservar no Airbnb em Adamantina e gostaria de tirar uma dúvida rápida."
   ),
   mensal: buildWhatsAppUrl(
-    "Olá! Tenho interesse em aluguel mensal na Kitnet Adamantina. Quais unidades estão disponíveis?"
-  ),
-  airbnb: buildWhatsAppUrl(
-    "Olá! Gostaria de consultar disponibilidade e tirar dúvidas sobre diárias / curta temporada na Kitnet Adamantina."
-  ),
-  visita: buildWhatsAppUrl(
-    "Olá! Gostaria de agendar uma visita para conhecer as kitnets em Adamantina."
+    "Olá! Tenho interesse no aluguel mensal na Kitnet Adamantina. Quais unidades estão disponíveis no momento?"
   ),
 } as const;
 
-export const HIGHLIGHTS = [
-  {
-    id: "localizacao",
-    title: "Ótima localização",
-    description: "Estamos a apenas 250 metros do Campus II da FAI, em bairro residencial tranquilo.",
-    icon: "map-pin",
-  },
-  {
-    id: "descomplicado",
-    title: "Aluguel descomplicado",
-    description: "Negociação direta com o proprietário, com opção de locação com ou sem fiador.",
-    icon: "handshake",
-  },
-  {
-    id: "espaco",
-    title: "Espaço planejado",
-    description: "Ambiente funcional de 26m², ideal para uma ou duas pessoas com total privacidade.",
-    icon: "home",
-  },
-  {
-    id: "suporte",
-    title: "Suporte aos moradores",
-    description: "Atendimento próximo e assistência para o bem-estar de todos os residentes e hóspedes.",
-    icon: "shield",
-  },
-] as const;
-
-export const CONDOMINIO_FEATURES = [
-  "Portão eletrônico com acesso por tag",
-  "Área para veículos em frente ao local",
-  "Monitoramento externo por 4 câmeras",
-  "Internet rápida e Wi-Fi estável",
-] as const;
-
-export const KITNET_FEATURES = [
-  "Ambiente integrado (quarto e cozinha)",
-  "Jardim de inverno privativo",
-  "Espaço planejado de 26m²",
-  "Banheiro privativo completo",
-] as const;
-
 export const AIRBNB_SHARED_AMENITIES = [
-  "Self check-in com mini-cofre de chaves",
+  "~25 m² privativos com ambiente funcional",
+  "Cozinha completa (geladeira com freezer, fogão com forno, micro-ondas, filtro de água e utensílios)",
   "Enxoval completo incluso nas diárias",
-  "Wi-Fi rápido e estável",
-  "Estacionamento gratuito em frente",
-  "Monitoramento externo por câmeras",
-  "Jardim de inverno privativo",
+  "Wi-Fi estável para trabalho e estudo",
+  "Check-in autônomo por mini-cofre de chaves",
+  "Estacionamento gratuito em frente e 4 câmeras externas 24h",
 ] as const;
 
-export const GALLERY_PHOTOS = [
+export const MENSAL_HIGHLIGHTS = [
   {
-    src: "/images/galeria/foto-01.webp",
-    alt: "Fachada e entrada do condomínio Kitnet Adamantina",
+    title: "Com ou sem mobília",
+    description:
+      "Opções sem mobília ou mobiliadas conforme a disponibilidade atual das unidades.",
   },
   {
-    src: "/images/galeria/foto-02.webp",
-    alt: "Corredor interno organizado e iluminado do condomínio",
+    title: "Cozinha prática e jardim de inverno",
+    description:
+      "Unidades com pia em inox, gabinete, armário aéreo e jardim de inverno privativo com ventilação natural.",
   },
   {
-    src: "/images/galeria/foto-03.webp",
-    alt: "Área externa e acesso seguro das kitnets em Adamantina",
+    title: "Segurança e acesso controlado",
+    description:
+      "Portão eletrônico com acesso por tag, monitoramento externo por 4 câmeras 24h e bairro residencial tranquilo.",
   },
   {
-    src: "/images/galeria/foto-04.webp",
-    alt: "Ambiente interno amplo de 26m² com boa iluminação natural",
-  },
-  {
-    src: "/images/galeria/foto-05.webp",
-    alt: "Espaço integrado de quarto e cozinha planejada na Kitnet Adamantina",
-  },
-  {
-    src: "/images/galeria/foto-06.webp",
-    alt: "Vista interna da kitnet mobiliada próxima ao Campus II da FAI",
-  },
-  {
-    src: "/images/galeria/foto-07.webp",
-    alt: "Bancada e área de cozinha equipada com armários",
-  },
-  {
-    src: "/images/galeria/foto-08.webp",
-    alt: "Jardim de inverno privativo com ventilação natural",
-  },
-  {
-    src: "/images/galeria/foto-09.webp",
-    alt: "Banheiro privativo revestido e bem iluminado",
-  },
-  {
-    src: "/images/galeria/foto-10.webp",
-    alt: "Detalhe do acabamento interno e piso das kitnets",
-  },
-  {
-    src: "/images/galeria/foto-11.webp",
-    alt: "Área de circulação e porta de acesso privativo",
-  },
-  {
-    src: "/images/galeria/foto-12.webp",
-    alt: "Vista geral do espaço funcional pronto para morar ou se hospedar",
+    title: "Negociação direta com o proprietário",
+    description:
+      "Locação com ou sem fiador e condições alinhadas diretamente com o proprietário, sem burocracia desnecessária.",
   },
 ] as const;
 
-export const TESTIMONIALS = [
+export interface TestimonialItem {
+  quote: string;
+  author: string;
+  source: string;
+}
+
+export const GUEST_TESTIMONIALS: TestimonialItem[] = [
+  {
+    quote:
+      "Meu lugar preferido para se hospedar em Adamantina, me sinto em casa, sempre que volto percebo melhoras nos detalhes, isso deixa a acomodação cada dia melhor.",
+    author: "Cláudia",
+    source: "Hóspede via Airbnb",
+  },
+  {
+    quote:
+      "O imóvel estava impecavelmente limpo, exatamente como nas fotos. A localização é excelente, bem tranquila e perto de tudo. O anfitrião foi muito atencioso, respondeu super rápido e nos recebeu com muita simpatia.",
+    author: "José Carlos",
+    source: "Hóspede via Airbnb",
+  },
+  {
+    quote:
+      "O espaço é maravilhoso, e tem tudo para 'morar', apesar de ter dormido apenas. Tem de tudo em uma casa, é aconchegante e os anfitriões são super acessíveis e dispostos quanto a estadia.",
+    author: "Fábio Avelino",
+    source: "Hóspede · Avaliação no Google",
+  },
+  {
+    quote:
+      "Nossa estadia foi ótima! O espaço é super completo e tudo está bem novo :) Com certeza voltaremos",
+    author: "Ana Paula",
+    source: "Hóspede via Airbnb",
+  },
+];
+
+export const RESIDENT_TESTIMONIALS: TestimonialItem[] = [
   {
     quote:
       "Ótima kitnet, bem aconchegante e super tranquilo, localizada próxima da faculdade.",
-    author: "Daiane",
-    role: "Moradora",
+    author: "Daiane Hendges",
+    source: "Moradora",
   },
   {
     quote:
       "Ambiente familiar, muito organizado, opção de mobiliado, ótimo!",
-    author: "Elaine",
-    role: "Mãe de morador",
-  },
-  {
-    quote:
-      "O local é muito bem localizado em relação à faculdade, o locatário muito prestativo. Sem reclamações.",
-    author: "Lucas",
-    role: "Morador",
+    author: "Elaine Silva",
+    source: "Mãe de morador",
   },
   {
     quote:
       "Um ótimo lugar, atende muito bem para acomodação de acadêmicos. Recomendo.",
-    author: "Antônio",
-    role: "Pai de morador",
+    author: "Antônio Rosseto",
+    source: "Pai de morador",
   },
   {
-    quote:
-      "Ambiente tranquilo, familiar e com segurança, muito bom.",
+    quote: "Ambiente tranquilo, familiar e com segurança, muito bom.",
     author: "Sirlene",
-    role: "Mãe de morador",
+    source: "Mãe de morador",
+  },
+];
+
+export interface GalleryPhoto {
+  src: string;
+  alt: string;
+  caption: string;
+  group: "condominio" | "acabamento";
+}
+
+export const GALLERY_PHOTOS: GalleryPhoto[] = [
+  {
+    src: "/images/galeria/foto-01.webp",
+    alt: "Fachada e entrada do condomínio Kitnet Adamantina",
+    caption: "Fachada e entrada com portão eletrônico",
+    group: "condominio",
   },
   {
-    quote: "Excelente localização, próxima à faculdade.",
-    author: "Carla",
-    role: "Mãe de morador",
+    src: "/images/galeria/foto-02.webp",
+    alt: "Corredor interno organizado e iluminado do condomínio",
+    caption: "Corredor interno organizado e iluminado",
+    group: "condominio",
   },
-] as const;
+  {
+    src: "/images/galeria/foto-03.webp",
+    alt: "Área externa e acesso seguro do condomínio em Adamantina",
+    caption: "Área externa e acesso seguro das unidades",
+    group: "condominio",
+  },
+  {
+    src: "/images/galeria/foto-04.webp",
+    alt: "Exemplo de ambiente interno integrado de ~25 m² com boa iluminação natural",
+    caption: "Ambiente integrado padrão (~25 m²)",
+    group: "acabamento",
+  },
+  {
+    src: "/images/galeria/foto-05.webp",
+    alt: "Exemplo de espaço integrado de quarto e cozinha na Kitnet Adamantina",
+    caption: "Integração de quarto e cozinha",
+    group: "acabamento",
+  },
+  {
+    src: "/images/galeria/foto-06.webp",
+    alt: "Exemplo de acabamento interno de unidade mobiliada próxima ao Campus II da FAI",
+    caption: "Exemplo de unidade mobiliada (~25 m²)",
+    group: "acabamento",
+  },
+  {
+    src: "/images/galeria/foto-07.webp",
+    alt: "Bancada de cozinha equipada com pia em inox, gabinete e armário aéreo",
+    caption: "Cozinha com pia em inox e armários",
+    group: "acabamento",
+  },
+  {
+    src: "/images/galeria/foto-08.webp",
+    alt: "Jardim de inverno privativo com ventilação natural",
+    caption: "Jardim de inverno privativo",
+    group: "acabamento",
+  },
+  {
+    src: "/images/galeria/foto-09.webp",
+    alt: "Banheiro privativo revestido e bem iluminado",
+    caption: "Banheiro privativo completo",
+    group: "acabamento",
+  },
+  {
+    src: "/images/galeria/foto-10.webp",
+    alt: "Detalhe do acabamento interno e piso das unidades de ~25 m²",
+    caption: "Acabamento interno e piso",
+    group: "acabamento",
+  },
+  {
+    src: "/images/galeria/foto-11.webp",
+    alt: "Porta de acesso privativo e circulação interna da unidade",
+    caption: "Acesso privativo da unidade",
+    group: "acabamento",
+  },
+  {
+    src: "/images/galeria/foto-12.webp",
+    alt: "Vista geral do layout funcional padrão de ~25 m²",
+    caption: "Layout funcional de ~25 m²",
+    group: "acabamento",
+  },
+];
 
 export interface FaqItem {
   question: string;
   answer: string;
-  category: "mensal" | "airbnb";
+  category: "temporada" | "mensal";
 }
 
 export const FAQS: FaqItem[] = [
-  // Aluguel Mensal (6 perguntas originais preservadas)
+  // Temporada / Airbnb (6 perguntas reais)
+  {
+    category: "temporada",
+    question: "Posso chegar fora do horário comercial?",
+    answer:
+      "Sim. Todos os 4 apartamentos de temporada contam com check-in autônomo via mini-cofre de chaves. Antes da sua chegada, enviamos todas as instruções pelo Airbnb para você entrar com total autonomia no horário mais conveniente.",
+  },
+  {
+    category: "temporada",
+    question: "Quais apartamentos têm ar-condicionado e quais têm ventilador?",
+    answer:
+      "Os Apartamentos 01 e 06 contam com ar-condicionado. O Apartamento 12 possui ventilador de teto e o Apartamento 05 possui ventilador. Todas as unidades ficam bem claras na vitrine acima para você escolher a opção ideal antes de reservar.",
+  },
+  {
+    category: "temporada",
+    question: "A cozinha permite cozinhar de verdade?",
+    answer:
+      "Sim. Não é apenas frigobar: todos os apartamentos têm cozinha equipada com geladeira com freezer, fogão com forno, micro-ondas, filtro de água e utensílios para preparar suas refeições com conforto.",
+  },
+  {
+    category: "temporada",
+    question: "Preciso levar roupa de cama e toalhas?",
+    answer:
+      "Não precisa. As diárias no Airbnb incluem enxoval completo de cama e banho, preparado para a quantidade de hóspedes da reserva.",
+  },
+  {
+    category: "temporada",
+    question: "Onde estaciono o carro e o bairro é seguro?",
+    answer:
+      "Há estacionamento gratuito em frente ao condomínio, em rua residencial tranquila no Residencial Rio Branco, com monitoramento externo por 4 câmeras 24 horas.",
+  },
+  {
+    category: "temporada",
+    question: "Quais são as regras sobre pets, festas, 3º hóspede e descontos?",
+    answer:
+      "Para manter a tranquilidade do condomínio, nos apartamentos de temporada não aceitamos pets, não são permitidas festas ou eventos e é proibido fumar nas áreas internas. Os Apartamentos 01, 06 e 12 recebem até 3 hóspedes (o Apto 05 recebe até 2). Pelo Airbnb há descontos automáticos de 20% para 7+ noites e 30% para 28+ noites.",
+  },
+  // Aluguel Mensal (4 perguntas reais — sem prazo mínimo nem IPTU)
   {
     category: "mensal",
-    question: "Qual o valor do aluguel mensal?",
+    question: "Preciso de fiador para alugar no mensal?",
     answer:
-      "O valor varia de acordo com o tipo de kitnet, sendo eles: mobiliada ou sem mobília. Além do aluguel, água, luz e internet são pagos conforme consumo. Entre em contato pelo WhatsApp para consultar as unidades disponíveis.",
+      "Não obrigatoriamente. Fazemos locação direta com o proprietário nas duas modalidades: com fiador ou sem fiador, alinhando a opção mais prática para o seu perfil.",
   },
   {
     category: "mensal",
-    question: "Preciso ter um fiador?",
+    question: "O que está incluso no valor a partir de R$ 1.200/mês?",
     answer:
-      "Temos duas possibilidades: com fiador e sem fiador (pelo seguro fiança). Com fiador você precisa de uma pessoa para assumir responsabilidades financeiras caso o contratante não realize o pagamento. Com seguro fiança você não precisa de um fiador, pagando mensalmente uma taxa de 8% do valor do aluguel como garantia.",
+      "O valor refere-se ao aluguel da kitnet privativa de ~25 m². Água, energia elétrica e internet são pagos à parte conforme o consumo de cada morador.",
   },
   {
     category: "mensal",
-    question: "Quando posso me mudar?",
+    question: "Qual é a distância real até a FAI?",
     answer:
-      "Assim que toda a documentação necessária estiver assinada por ambas as partes, o locatário recebe as chaves e pode se mudar quando quiser.",
+      "Estamos a cerca de 250 metros do Campus II da FAI, no Residencial Rio Branco — cerca de 3 minutos a pé, com mercados, padarias e academias nas proximidades.",
   },
   {
     category: "mensal",
-    question: "Qual o tamanho da kitnet?",
+    question: "As kitnets são mobiliadas e o condomínio é seguro?",
     answer:
-      "A kitnet possui um ambiente planejado com 26m², integrando quarto, cozinha, banheiro privativo e jardim de inverno.",
-  },
-  {
-    category: "mensal",
-    question: "Pode mais de uma pessoa? E pets?",
-    answer:
-      "No aluguel mensal, o espaço da kitnet é ideal para morar de uma a duas pessoas. Quanto aos pets na locação mensal, aceitamos animais domésticos de pequeno porte (gato e cachorro), desde que fiquem dentro da kitnet e não incomodem os moradores do condomínio. (Obs.: nos apartamentos de temporada do Airbnb não aceitamos pets.)",
-  },
-  {
-    category: "mensal",
-    question: "Tem garagem?",
-    answer:
-      "Possuímos espaço gratuito para veículos na frente do condomínio (com monitoramento externo por câmeras) e, para motocicletas, é possível deixar dentro do condomínio. Ambos em áreas descobertas.",
-  },
-  // Diárias / Temporada (Airbnb)
-  {
-    category: "airbnb",
-    question: "Como funciona o check-in nos apartamentos do Airbnb?",
-    answer:
-      "Todos os nossos 4 apartamentos no Airbnb contam com self check-in prático via mini-cofre de chaves. Você recebe as instruções completas antes da chegada e pode entrar com autonomia mesmo fora do horário comercial.",
-  },
-  {
-    category: "airbnb",
-    question: "O que está incluso nas diárias de curta temporada?",
-    answer:
-      "As diárias incluem enxoval completo (roupa de cama e banho), cozinha equipada com geladeira, fogão, micro-ondas e cafeteira, Wi-Fi rápido, TV e estacionamento gratuito em frente. Os Apartamentos 01 e 06 contam com Ar-Condicionado, e os Apartamentos 12 e 05 contam com ventilador e tanquinho.",
-  },
-  {
-    category: "airbnb",
-    question: "Quais são as regras para hospedagem por temporada?",
-    answer:
-      "Para manter o ambiente tranquilo e familiar do condomínio, nos apartamentos de temporada (Airbnb) não aceitamos pets, não são permitidas festas ou eventos e é proibido fumar nas áreas internas.",
-  },
-  {
-    category: "airbnb",
-    question: "Como consultar valores ou reservar por vários dias/semanas?",
-    answer:
-      "Você pode ver datas livres e valores em tempo real clicando em \"Ver datas no Airbnb\" no apartamento desejado (com 20% de desconto automático para 7+ noites e 30% para 28+ noites), ou chamar direto no WhatsApp para tirar dúvidas sobre estadias mais longas.",
+      "Temos opções sem mobília — que já contam com pia em inox, gabinete, armário aéreo, suporte de TV e espera para ar-condicionado — e opções mobiliadas conforme disponibilidade. O condomínio é familiar e conta com portão eletrônico com tag e 4 câmeras externas 24 horas.",
   },
 ];

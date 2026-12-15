@@ -1,23 +1,31 @@
 "use client";
 
+import { track } from "@vercel/analytics";
 import { useState } from "react";
-import { CloseIcon, LogoMark, MenuIcon, WhatsAppIcon } from "./Icons";
-import { WHATSAPP_LINKS } from "@/lib/site-data";
+import { CloseIcon, LogoMark, MenuIcon } from "./Icons";
 
 const NAV_ITEMS = [
-  { label: "Diárias (Airbnb)", href: "#airbnb" },
+  { label: "Temporada", href: "#temporada" },
   { label: "Aluguel Mensal", href: "#mensal" },
-  { label: "Imagens", href: "#imagens" },
+  { label: "Fotos", href: "#imagens" },
   { label: "Localização", href: "#localizacao" },
-  { label: "Depoimentos", href: "#feedbacks" },
-  { label: "Perguntas", href: "#perguntas-frequentes" },
+  { label: "Dúvidas", href: "#perguntas-frequentes" },
 ];
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
 
+  const handleCtaClick = (surface: "desktop" | "mobile") => {
+    try {
+      track("navbar_cta_click", { surface, target: "temporada" });
+    } catch {
+      // Ignore analytics errors
+    }
+    setOpen(false);
+  };
+
   return (
-    <header className="sticky top-0 z-40 border-b border-surface-divider bg-white/95 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-surface-divider bg-white">
       <div className="mx-auto flex h-[72px] max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a
           href="#home"
@@ -42,15 +50,13 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-3 lg:flex">
+        <div className="hidden items-center lg:flex">
           <a
-            href={WHATSAPP_LINKS.geral}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-hover"
+            href="#temporada"
+            onClick={() => handleCtaClick("desktop")}
+            className="inline-flex items-center justify-center rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-hover"
           >
-            <WhatsAppIcon className="h-4 w-4" />
-            <span>Entrar em contato</span>
+            Consultar datas
           </a>
         </div>
 
@@ -77,29 +83,19 @@ export function Navbar() {
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className="rounded-xl px-3 py-2.5 text-sm font-medium text-ink-title transition-colors hover:bg-brand-subtle/60 hover:text-brand"
+                className="rounded-xl px-3 py-2.5 text-sm font-medium text-ink-title transition-colors hover:bg-brand-subtle hover:text-brand"
               >
                 {item.label}
               </a>
             ))}
           </nav>
-          <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
+          <div className="mt-4">
             <a
-              href={WHATSAPP_LINKS.mensal}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => setOpen(false)}
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-brand px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-hover"
+              href="#temporada"
+              onClick={() => handleCtaClick("mobile")}
+              className="inline-flex w-full items-center justify-center rounded-full bg-brand px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-hover"
             >
-              <WhatsAppIcon className="h-4 w-4" />
-              <span>Aluguel Mensal</span>
-            </a>
-            <a
-              href="#airbnb"
-              onClick={() => setOpen(false)}
-              className="inline-flex items-center justify-center gap-2 rounded-full border border-airbnb bg-airbnb-subtle px-4 py-2.5 text-sm font-semibold text-airbnb transition-colors hover:bg-airbnb hover:text-white"
-            >
-              <span>Ver Diárias no Airbnb</span>
+              Consultar datas
             </a>
           </div>
         </div>

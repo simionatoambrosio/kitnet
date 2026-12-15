@@ -5,7 +5,7 @@ type IconProps = SVGProps<SVGSVGElement>;
 export function LogoMark(props: IconProps) {
   return (
     <svg viewBox="0 0 32 32" fill="none" aria-hidden="true" {...props}>
-      <rect width="32" height="32" rx="8" fill="#0D5934" />
+      <rect width="32" height="32" rx="8" fill="#156242" />
       <path
         d="M8.5 15.2L16 9L23.5 15.2V22.5C23.5 23.05 23.05 23.5 22.5 23.5H18.5V18.25C18.5 17.7 18.05 17.25 17.5 17.25H14.5C13.95 17.25 13.5 17.7 13.5 18.25V23.5H9.5C8.95 23.5 8.5 23.05 8.5 22.5V15.2Z"
         fill="#FFFFFF"

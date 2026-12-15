@@ -1,20 +1,17 @@
-import { buildWhatsAppUrl } from "./site-data";
-
 export interface AirbnbListing {
   id: string;
   number: string;
   title: string;
-  subtitle: string;
+  description: string;
+  climate: string;
   rating: string;
   reviewLabel: string;
   badge?: string;
   capacity: string;
-  amenities: string[];
-  note?: string;
+  highlights: string[];
   coverImage: string;
   fallbackImage: string;
   airbnbUrl: string;
-  whatsappUrl: string;
   syncedLive: boolean;
 }
 
@@ -22,94 +19,89 @@ const STATIC_LISTINGS: Omit<AirbnbListing, "syncedLive">[] = [
   {
     id: "1484992276027347299",
     number: "01",
-    title: "Apartamento 01: Ar-Condicionado, TV e Cozinha",
-    subtitle: "O mais completo — conforto total com estação de trabalho ergonômica.",
+    title: "Apartamento 01",
+    description:
+      "Ideal pra quem trabalha ou estuda na cidade. Tem ar-condicionado, Smart TV, mesa pra trabalhar com prateleiras e cadeira confortável, cafeteira elétrica com café, sanduicheira, blackout, secador e ferro de passar.",
+    climate: "Ar-condicionado",
     rating: "4,98",
-    reviewLabel: "59+ avaliações",
+    reviewLabel: "61 avaliações",
     badge: "Preferido dos Hóspedes",
     capacity: "Até 3 hóspedes",
-    amenities: [
-      "Ar-Condicionado",
+    highlights: [
+      "Ar-condicionado",
       "Smart TV",
-      "Cozinha completa",
-      "Mesa ergonômica",
+      "Mesa pra trabalhar",
+      "Cafeteira e sanduicheira",
       "Cortinas blackout",
     ],
     coverImage: "/images/airbnb/apto-01.webp",
     fallbackImage: "/images/airbnb/apto-01.webp",
     airbnbUrl: "https://www.airbnb.com.br/rooms/1484992276027347299",
-    whatsappUrl: buildWhatsAppUrl(
-      "Olá! Gostaria de consultar disponibilidade e tirar dúvidas sobre o Apartamento 01 (Airbnb) em Adamantina."
-    ),
   },
   {
     id: "1747441935048506685",
     number: "06",
-    title: "Apartamento 06: Ar-Condicionado, TV e Cozinha",
-    subtitle: "Conforto executivo com ar-condicionado — ideal para trabalho ou casal.",
+    title: "Apartamento 06",
+    description:
+      "O preferido de quem vem a trabalho. Perfil executivo com ar-condicionado, TV, mesa de trabalho, cozinha completa com cafeteira e café, blackout, secador de cabelo e colchão extra sob pedido.",
+    climate: "Ar-condicionado",
     rating: "4,92",
     reviewLabel: "Preferido dos Hóspedes",
     badge: "Preferido dos Hóspedes",
     capacity: "Até 3 hóspedes",
-    amenities: [
-      "Ar-Condicionado",
+    highlights: [
+      "Ar-condicionado",
       "TV",
-      "Cozinha equipada",
-      "Espaço de trabalho",
+      "Mesa de trabalho",
+      "Cafeteira com café",
       "Cortinas blackout",
     ],
     coverImage: "/images/airbnb/apto-06.webp",
     fallbackImage: "/images/airbnb/apto-06.webp",
     airbnbUrl: "https://www.airbnb.com.br/rooms/1747441935048506685",
-    whatsappUrl: buildWhatsAppUrl(
-      "Olá! Gostaria de consultar disponibilidade e tirar dúvidas sobre o Apartamento 06 (Airbnb) em Adamantina."
-    ),
   },
   {
     id: "1621073961957058702",
     number: "12",
-    title: "Apartamento 12: Ventilador, TV e Cozinha",
-    subtitle: "Campeão de custo-benefício com nota máxima, Smart TV e tanquinho.",
+    title: "Apartamento 12",
+    description:
+      "Nota máxima em mais de 37 avaliações. Conta com ventilador de teto, Smart TV, mesa de trabalho, cozinha equipada com cafeteira e coador, cortinas blackout e espaço pra até 3 pessoas.",
+    climate: "Ventilador de teto",
     rating: "5,0",
     reviewLabel: "37+ avaliações",
     badge: "Preferido dos Hóspedes",
     capacity: "Até 3 hóspedes",
-    amenities: [
-      "Ventilador",
+    highlights: [
+      "Ventilador de teto",
       "Smart TV",
-      "Cozinha completa",
-      "Tanquinho",
       "Mesa de trabalho",
+      "Cafeteira e coador",
+      "Cortinas blackout",
     ],
     coverImage: "/images/airbnb/apto-12.webp",
     fallbackImage: "/images/airbnb/apto-12.webp",
     airbnbUrl: "https://www.airbnb.com.br/rooms/1621073961957058702",
-    whatsappUrl: buildWhatsAppUrl(
-      "Olá! Gostaria de consultar disponibilidade e tirar dúvidas sobre o Apartamento 12 (Airbnb) em Adamantina."
-    ),
   },
   {
     id: "1816967404806064381",
     number: "05",
-    title: "Apartamento 05: Ventilador, TV e Cozinha",
-    subtitle: "Opção prática e econômica para 1 ou 2 pessoas, com internet cabeada.",
+    title: "Apartamento 05",
+    description:
+      'Prático e direto pro casal ou quem viaja sozinho. Tem ventilador, TV 32", mesa de trabalho com internet via cabo Ethernet além do Wi-Fi e cozinha completa com café.',
+    climate: "Ventilador",
     rating: "5,0",
-    reviewLabel: "Unidade recente",
-    badge: "Opção Econômica",
+    reviewLabel: "Nota máxima",
     capacity: "Até 2 hóspedes",
-    amenities: [
+    highlights: [
       "Ventilador",
-      "TV",
+      'TV 32"',
+      "Mesa de trabalho",
+      "Internet cabo Ethernet",
       "Cozinha completa",
-      "Tanquinho",
-      "Internet Ethernet",
     ],
     coverImage: "/images/airbnb/apto-05.webp",
     fallbackImage: "/images/airbnb/apto-05.webp",
     airbnbUrl: "https://www.airbnb.com.br/rooms/1816967404806064381",
-    whatsappUrl: buildWhatsAppUrl(
-      "Olá! Gostaria de consultar disponibilidade e tirar dúvidas sobre o Apartamento 05 (Airbnb) em Adamantina."
-    ),
   },
 ];
 
@@ -139,29 +131,6 @@ function extractMeta(html: string, property: string): string | null {
   return reverseMatch?.[1] ? decodeHtmlEntities(reverseMatch[1]) : null;
 }
 
-function syncAmenitiesWithTitle(baseAmenities: string[], liveTitle: string): string[] {
-  const updated = [...baseAmenities];
-  const lower = liveTitle.toLowerCase();
-
-  // Keep climate control tag synced if the Airbnb title changes
-  if (lower.includes("ar-condicionado") || lower.includes("ar condicionado")) {
-    const idx = updated.findIndex(
-      (a) => a.toLowerCase().includes("ventilador") || a.toLowerCase().includes("climatizador")
-    );
-    if (idx !== -1) updated[idx] = "Ar-Condicionado";
-    else if (!updated.some((a) => a.toLowerCase().includes("ar-condicionado"))) {
-      updated.unshift("Ar-Condicionado");
-    }
-  } else if (lower.includes("ventilador")) {
-    const idx = updated.findIndex(
-      (a) => a.toLowerCase().includes("ar-condicionado") || a.toLowerCase().includes("climatizador")
-    );
-    if (idx !== -1) updated[idx] = "Ventilador";
-  }
-
-  return updated;
-}
-
 async function fetchLiveListing(
   base: Omit<AirbnbListing, "syncedLive">
 ): Promise<AirbnbListing> {
@@ -186,17 +155,9 @@ async function fetchLiveListing(
     }
 
     const html = await response.text();
-    const ogDescription = extractMeta(html, "og:description");
     const ogTitle = extractMeta(html, "og:title");
     const ogImage = extractMeta(html, "og:image");
 
-    // On Airbnb PT-BR, og:description holds the exact listing title (e.g. "Apartamento 01: Ar-Condicionado, TV e Cozinha")
-    const liveTitle =
-      ogDescription && ogDescription.toLowerCase().includes("apartamento")
-        ? ogDescription.replace(/\.$/, "").trim()
-        : base.title;
-
-    // Parse live rating from og:title (e.g. "Apartamento · Adamantina · ★4,98 · 1 quarto...")
     let liveRating = base.rating;
     if (ogTitle) {
       const ratingMatch = ogTitle.match(/★\s*([0-9]+[.,][0-9]+)/);
@@ -212,10 +173,8 @@ async function fetchLiveListing(
 
     return {
       ...base,
-      title: liveTitle,
       rating: liveRating,
       coverImage: liveCover,
-      amenities: syncAmenitiesWithTitle(base.amenities, liveTitle),
       syncedLive: true,
     };
   } catch {
